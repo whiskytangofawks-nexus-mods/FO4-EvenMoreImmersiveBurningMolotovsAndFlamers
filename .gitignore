@@ -5,3 +5,5 @@
 !/plugin-source/
 !/plugin-source/**
 !/Even\ More\ Immersive\ Burning\ Molotovs\ and\ Flamers.manifest.json
+!/.github/
+!/.github/**
